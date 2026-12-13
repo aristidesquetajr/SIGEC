@@ -39,16 +39,6 @@ if (isset($_GET['editar'])) {
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Unidades consumidoras</h2>
-        <p>Cadastre as habitações e espaços que partilham a instalação. Cada unidade pode ter um contador activo.</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/contadores.php">Gerir contadores</a>
-    </div>
-</div>
-
 <div class="grid grid--form">
     <div class="stack">
         <div class="card">

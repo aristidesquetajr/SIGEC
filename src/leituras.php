@@ -90,19 +90,8 @@ $preview = ConsumoService::previewPeriodo($periodo);
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Leituras</h2>
-        <p>Registe a leitura mensal, valide a sequência temporal e corrija incoerências com motivo obrigatório (RN-01, RN-02, RN-04).</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/contadores.php">Contadores</a>
-        <a class="btn btn--ghost btn--sm" href="/alertas.php">Alertas</a>
-    </div>
-</div>
-
 <?php if ($corrigindo !== null): ?>
-    <div class="card" style="border-color:var(--warning)">
+    <div class="card mb-16" style="border-color:var(--warning)">
         <div class="card__head">
             <div>
                 <h3>Corrigir leitura #<?= (int) $corrigindo['id'] ?></h3>

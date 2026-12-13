@@ -36,34 +36,8 @@ if ($consumidor) {
     $ultimoFechado = $historico !== [] ? $historico[count($historico) - 1] : null;
 }
 
-$acoes = [];
-if (in_array($perfil, ['administrador', 'tecnico'], true)) {
-    $acoes[] = ['Nova leitura', '/leituras.php', 'btn--primary'];
-    $acoes[] = ['Substituir contador', '/contadores.php', 'btn--secondary'];
-}
-if (in_array($perfil, ['administrador', 'gestor'], true)) {
-    $acoes[] = ['Gerir períodos', '/periodos.php', 'btn--secondary'];
-}
-$acoes[] = ['Ver relatórios', '/relatorios.php', 'btn--secondary'];
-
 require __DIR__ . '/includes/header.php';
 ?>
-
-<div class="page-head">
-    <div>
-        <h2><?= $consumidor ? 'O meu consumo' : 'Resumo da comunidade' ?></h2>
-        <p>
-            <?= $consumidor
-                ? 'Acompanhe o consumo da sua unidade, os alertas e os demonstrativos simulados.'
-                : 'Indicadores do período actual, últimas leituras e alertas por resolver.' ?>
-        </p>
-    </div>
-    <div class="page-head__actions">
-        <?php foreach ($acoes as [$rotuloAcao, $url, $classe]): ?>
-            <a class="btn <?= e($classe) ?> btn--sm" href="<?= e($url) ?>"><?= e($rotuloAcao) ?></a>
-        <?php endforeach; ?>
-    </div>
-</div>
 
 <?php if ($consumidor && !$temUnidade): ?>
     <div class="alert alert--aviso">

@@ -90,7 +90,6 @@ $totalAlertas = (int) Database::scalar($sqlAlertas);
                     <small><?= e(rotulo($perfil)) ?></small>
                 </div>
             </div>
-            <p class="sidebar__note">Dados fictícios · Projecto académico</p>
         </div>
     </aside>
 

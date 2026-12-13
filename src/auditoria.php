@@ -49,17 +49,6 @@ $contagens = Database::fetchOne(
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Auditoria</h2>
-        <p>Quem fez o quê, quando e a partir de que IP. Correções de leituras preservam sempre o valor anterior.</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/leituras.php?estado=corrigida">Leituras corrigidas</a>
-        <a class="btn btn--ghost btn--sm" href="/perfil.php">O meu perfil</a>
-    </div>
-</div>
-
 <div class="grid grid--4">
     <div class="kpi">
         <p class="kpi__label">Registos</p>

@@ -44,17 +44,6 @@ $contagem = Database::fetchOne(
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Equipamentos</h2>
-        <p>Registo do parque técnico. O estado «avariado» deve estar associado a uma manutenção correctiva.</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/manutencoes.php">Manutenções</a>
-        <a class="btn btn--ghost btn--sm" href="/producao.php">Produção</a>
-    </div>
-</div>
-
 <div class="grid grid--4">
     <div class="kpi">
         <p class="kpi__label">Total</p>

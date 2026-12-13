@@ -44,17 +44,6 @@ for ($i = 0; $i < 12; $i++) {
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Produção solar</h2>
-        <p>Registe a energia diária e as indisponibilidades. Uma indisponibilidade gera alerta de falha de produção.</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/equipamentos.php">Equipamentos</a>
-        <a class="btn btn--ghost btn--sm" href="/alertas.php">Alertas</a>
-    </div>
-</div>
-
 <div class="grid grid--4">
     <div class="kpi kpi--brand">
         <p class="kpi__label">Produção do mês</p>

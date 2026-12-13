@@ -48,19 +48,6 @@ $permissoes = [
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>O meu perfil</h2>
-        <p>Dados usados na identificação das acções e na auditoria do sistema.</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/dashboard.php">Voltar ao dashboard</a>
-        <?php if ($perfil === 'administrador'): ?>
-            <a class="btn btn--ghost btn--sm" href="/auditoria.php">Auditoria</a>
-        <?php endif; ?>
-    </div>
-</div>
-
 <div class="grid grid--form">
     <div class="stack">
         <div class="card">

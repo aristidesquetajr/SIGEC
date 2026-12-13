@@ -66,17 +66,6 @@ $unidadesSemContador = Database::fetchAll(
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Contadores</h2>
-        <p>Cada unidade tem um contador activo. A substituição regista a leitura final do antigo e a inicial do novo, mantendo a cadeia (RN-05).</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/leituras.php">Registar leitura</a>
-        <a class="btn btn--ghost btn--sm" href="/unidades.php">Unidades</a>
-    </div>
-</div>
-
 <div class="grid grid--form">
     <div class="stack">
         <div class="card">

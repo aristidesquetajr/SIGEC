@@ -51,16 +51,6 @@ $resumo = Database::fetchOne(
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Manutenções</h2>
-        <p>Planeie intervenções preventivas e acompanhe correctivas. Concluir exige data de fim e pode registar custo.</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/equipamentos.php">Equipamentos</a>
-    </div>
-</div>
-
 <div class="grid grid--4">
     <div class="kpi">
         <p class="kpi__label">Abertas</p>

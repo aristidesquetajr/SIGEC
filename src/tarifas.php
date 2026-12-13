@@ -39,17 +39,6 @@ $periodos = Database::fetchAll(
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Tarifas</h2>
-        <p>A tarifa do fim do período é congelada no fecho. Alterações posteriores não recalculam períodos fechados (RN-03).</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/periodos.php">Períodos</a>
-        <a class="btn btn--ghost btn--sm" href="/relatorios.php">Relatórios</a>
-    </div>
-</div>
-
 <div class="grid grid--form">
     <div class="stack">
         <div class="card">

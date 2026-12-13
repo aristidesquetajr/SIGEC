@@ -77,7 +77,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </div>
         </div>
 
-        <p class="login-art__point">Projecto académico · Dados fictícios · PHP + MySQL</p>
+        <p></p>
     </section>
 
     <section class="login-form-side">

@@ -42,17 +42,6 @@ $tarifas = Database::fetchAll('SELECT * FROM tarifas ORDER BY vigencia_inicio DE
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Períodos de facturação</h2>
-        <p>O fecho congela a tarifa aplicada e gera os demonstrativos simulados de cada unidade (RN-03).</p>
-    </div>
-    <div class="page-head__actions">
-        <a class="btn btn--secondary btn--sm" href="/tarifas.php">Tarifas</a>
-        <a class="btn btn--ghost btn--sm" href="/relatorios.php">Relatórios</a>
-    </div>
-</div>
-
 <?php if ($pendente > 0): ?>
     <div class="alert alert--aviso">
         <span>
@@ -63,7 +52,7 @@ require __DIR__ . '/includes/header.php';
 <?php endif; ?>
 
 <?php if ($periodoVisto !== null): ?>
-    <div class="card">
+    <div class="card mb-16">
         <div class="card__head">
             <div>
                 <h3>Pré-visualização — <?= e((string) $periodoVisto['referencia']) ?></h3>

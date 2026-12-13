@@ -67,19 +67,6 @@ $contagens = Database::fetchOne(
 require __DIR__ . '/includes/header.php';
 ?>
 
-<div class="page-head">
-    <div>
-        <h2>Alertas</h2>
-        <p>Prioridade por severidade. Resolver um alerta exige uma acção concreta (correcção, manutenção ou validação).</p>
-    </div>
-    <div class="page-head__actions">
-        <?php if (!$consumidor): ?>
-            <a class="btn btn--secondary btn--sm" href="/leituras.php?estado=anomala">Leituras anómalas</a>
-            <a class="btn btn--ghost btn--sm" href="/manutencoes.php">Manutenções</a>
-        <?php endif; ?>
-    </div>
-</div>
-
 <div class="grid grid--4">
     <div class="kpi">
         <p class="kpi__label">Por resolver</p>

@@ -180,8 +180,6 @@ code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monosp
 .sidebar__user strong { font-size: .84rem; color: #f1f5f9; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .sidebar__user small { color: #94a3b8; font-size: .72rem; }
 
-.sidebar__note { margin-top: 12px; padding: 0 6px; color: #64748b; font-size: .68rem; }
-
 .avatar {
     width: 40px;
     height: 40px;
@@ -330,8 +328,6 @@ code, .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monosp
 .stack--sm { gap: 10px; }
 .row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .row--between { justify-content: space-between; }
-.mt-16 { margin-top: 16px; }
-.mt-24 { margin-top: 24px; }
 
 /* ------------------------------------------------------------
    Cartões
@@ -810,6 +806,10 @@ details.segments .segments__body { padding: 0 15px 14px; }
 .login-card .btn { margin-top: 18px; }
 
 .login-error { margin-top: 16px; }
+
+.mt-16 { margin-top: 16px; }
+.mb-16 { margin-bottom: 16px; }
+.mt-24 { margin-top: 24px; }
 
 @media (max-width: 900px) {
     .login-page { grid-template-columns: 1fr; }
