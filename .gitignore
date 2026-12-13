@@ -1,5 +1,5 @@
 # ============================================================
-# Biblioteca Universitária — .gitignore
+# SIGEC — .gitignore
 # Regra: versionar código, esquema SQL, documentação e imagens
 # do site. Nunca versionar credenciais, uploads de utilizadores,
 # logs nem ficheiros gerados pela máquina.

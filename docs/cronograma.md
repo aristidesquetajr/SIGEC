@@ -29,17 +29,17 @@
 | F1 — Planeamento e análise | M1 | `[x]` | Âmbito, actores, riscos e papéis definidos | `docs/01-plano.md` (demonstração em aula pendente) |
 | F2 — Requisitos | M2 | `[x]` | 8–12 RF, 5+ RNF, RN, US e rastreabilidade | `docs/02-requisitos.md` (demonstração em aula pendente) |
 | F3 — Modelação UML e dados | M3 | `[x]` | Diagramas UML + modelo lógico/físico | `docs/03-modelacao.md` + `docs/diagramas/` (demonstração em aula pendente) |
-| F4 — Arquitectura e UX | M3 | `[ ]` | Arquitectura em camadas + protótipos | `docs/04-arquitectura.md` |
+| F4 — Arquitectura e UX | M3 | `[x]` | Arquitectura em camadas + protótipos | `docs/04-arquitectura.md` + `docs/diagramas/` (demonstração em aula pendente) |
 | F5 — Implementação do MVP | M4 | `[x]` | 4 fluxos essenciais a funcionar | `src/` + `docs/05-testes.md` |
 | F6 — Testes | M4 | `[x]` | 6+ testes, 2 negativos, cenário 6.7 | `docs/05-testes.md` |
 | F7 — Relatório e entrega | — | `[ ]` | PDF + código + matriz + declaração IA | PDF submetido |
 | F8 — Defesa | M5 | `[ ]` | Demonstração + alteração supervisionada | grelha da defesa |
 
-**Progresso actual:** 6 de 9 fases concluídas (67%) — F0, F1, F2, F3, F5 e F6.
+**Progresso actual:** 7 de 9 fases concluídas (78%) — F0, F1, F2, F3, F4, F5 e F6.
 
-**Próxima fase:** **F4 — Arquitectura e experiência de utilização (M3)**, seguida
-de F7 (relatório) e F8 (defesa). O código e os testes já estão adiantados; o
-caminho crítico é agora a arquitectura e o relatório.
+**Próxima fase:** **F7 — Relatório e entrega**, seguida de F8 (defesa). O código,
+os testes e a documentação técnica estão concluídos; o caminho crítico é agora
+compor e submeter o PDF e preparar a demonstração.
 
 ---
 
@@ -135,12 +135,17 @@ caminho crítico é agora a arquitectura e o relatório.
 
 **Objectivo:** definir a solução em camadas e os ecrãs antes da implementação final.
 
-- [ ] Documentar a arquitectura cliente-servidor em 3 camadas (apresentação, lógica, dados).
-- [ ] Descrever componentes, responsabilidades e dependências.
-- [ ] Desenhar o diagrama de implantação (browser → Apache/PHP → MySQL).
-- [ ] Criar protótipos/wireframes dos ecrãs: login, dashboard, leituras, contadores, períodos, relatórios.
-- [ ] Definir princípios de usabilidade: linguagem simples, feedback de erro, estados vazios, responsividade.
-- [ ] Justificar as escolhas tecnológicas e de arquitectura.
+- [x] Documentar a arquitectura cliente-servidor em 3 camadas (apresentação, lógica, dados).
+- [x] Descrever componentes, responsabilidades e dependências.
+- [x] Desenhar o diagrama de implantação (browser → Apache/PHP → MySQL).
+- [x] Criar protótipos/wireframes dos ecrãs: login, dashboard, leituras, contadores, períodos, relatórios.
+- [x] Definir princípios de usabilidade: linguagem simples, feedback de erro, estados vazios, responsividade.
+- [x] Justificar as escolhas tecnológicas e de arquitectura.
+
+> Produzidos quatro diagramas novos: camadas (11), implantação (12), mapa de
+> navegação por perfil (13) e seis protótipos de baixa fidelidade (14). A matriz de
+> acesso foi verificada com sessões reais e a página de períodos passou a exigir
+> administrador ou gestor.
 
 **Check de fase:**
 > Um elemento externo percebe, sem explicação, como navegar do login até ao fecho de período usando os protótipos; a arquitectura identifica claramente onde vive cada regra.
@@ -343,8 +348,10 @@ docker compose exec app php -v
 | 13/12/2026 | F1 | Plano do projecto com âmbito, actores, fronteira, papéis, riscos e MVP | `docs/01-plano.md` |
 | 13/12/2026 | F2 | 12 RF, 8 RNF, RN-01…RN-11, 14 UC, 12 US e matriz de rastreabilidade | `docs/02-requisitos.md` |
 | 13/12/2026 | F3 | 10 diagramas draw.io (casos de uso, classes, 4 sequências, actividades, 2 estados, dados) e modelo lógico/físico validado | `docs/03-modelacao.md`, `docs/diagramas/` |
+| 13/12/2026 | F4 | Arquitectura em camadas, implantação, navegação por perfil, 6 protótipos e matriz de acesso verificada | `docs/04-arquitectura.md`, `docs/diagramas/11…14` |
 
-**Próximo passo:** abrir F4 e produzir `docs/04-arquitectura.md` com a arquitectura
-em camadas, o fluxo de um pedido, os contentores Docker, as decisões de segurança e
-o mapa de navegação. Os marcos M1, M2 e M3 continuam abertos até à demonstração em
-aula, apesar de os artefactos já estarem no repositório.
+**Próximo passo:** abrir F7 e compor o relatório final com o enunciado, o plano, os
+requisitos, a modelação, a arquitectura, os testes, a matriz de rastreabilidade e a
+declaração de uso de IA, para submissão até 18/12/2026 às 23h59. Os marcos M1, M2 e
+M3 continuam abertos até à demonstração em aula, apesar de os artefactos já estarem
+no repositório.

@@ -9,7 +9,7 @@ use App\Services\RelatorioService;
 
 require __DIR__ . '/bootstrap.php';
 
-Auth::requireLogin();
+Auth::requireRole(['administrador', 'gestor']);
 
 $pageTitle = 'Períodos';
 $pageSubtitle = 'Ciclo de facturação simulada: aberto → em revisão → fechado.';
