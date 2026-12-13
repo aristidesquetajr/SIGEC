@@ -112,16 +112,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                 <button class="btn btn--primary btn--block" type="submit">Entrar</button>
             </form>
-
-            <div class="login-card__foot">
-                <p><strong>Contas de demonstração</strong> (dados fictícios):</p>
-                <div class="demo-users">
-                    <code><b>admin@sigec.ao</b> · Admin@123 · administrador</code>
-                    <code><b>tecnico@sigec.ao</b> · Tecnico@123 · técnico</code>
-                    <code><b>gestor@sigec.ao</b> · Gestor@123 · gestor</code>
-                    <code><b>consumidor@sigec.ao</b> · Consumidor@123 · consumidor</code>
-                </div>
-            </div>
         </div>
     </section>
 </body>

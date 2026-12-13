@@ -808,12 +808,6 @@ details.segments .segments__body { padding: 0 15px 14px; }
 .login-card form { margin-top: 24px; }
 .login-card .field + .field { margin-top: 14px; }
 .login-card .btn { margin-top: 18px; }
-.login-card__foot { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
-.login-card__foot p { color: var(--muted); font-size: .76rem; }
-
-.demo-users { display: grid; gap: 6px; margin-top: 10px; }
-.demo-users code { display: block; padding: 7px 9px; border-radius: 7px; background: #f8fafc; border: 1px solid var(--line); color: var(--ink-soft); font-size: .72rem; }
-.demo-users code b { color: var(--brand-strong); }
 
 .login-error { margin-top: 16px; }
 
