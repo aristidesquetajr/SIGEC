@@ -26,7 +26,7 @@
 | Fase | Marco | Estado | Check de saída | Evidência |
 | --- | --- | --- | --- | --- |
 | F0 — Fundação técnica | — | `[x]` | Docker + BD + login a funcionar | `README.md`, `docker-compose.yml`, `database/*.sql`, commit `e2bfcb5` |
-| F1 — Planeamento e análise | M1 | `[ ]` | Âmbito, actores, riscos e papéis definidos | `docs/01-plano.md` |
+| F1 — Planeamento e análise | M1 | `[x]` | Âmbito, actores, riscos e papéis definidos | `docs/01-plano.md` (demonstração em aula pendente) |
 | F2 — Requisitos | M2 | `[ ]` | 8–12 RF, 5+ RNF, RN, US e rastreabilidade | `docs/02-requisitos.md` |
 | F3 — Modelação UML e dados | M3 | `[ ]` | 5 diagramas UML + modelo lógico/físico | `docs/03-modelacao.md` |
 | F4 — Arquitectura e UX | M3 | `[ ]` | Arquitectura em camadas + protótipos | `docs/04-arquitectura.md` |
@@ -35,11 +35,11 @@
 | F7 — Relatório e entrega | — | `[ ]` | PDF + código + matriz + declaração IA | PDF submetido |
 | F8 — Defesa | M5 | `[ ]` | Demonstração + alteração supervisionada | grelha da defesa |
 
-**Progresso actual:** 3 de 9 fases concluídas (33%) — F0, F5 e F6.
+**Progresso actual:** 4 de 9 fases concluídas (44%) — F0, F1, F5 e F6.
 
-**Próxima fase:** **F1 — Planeamento e análise (M1)**, seguida de F2 (requisitos),
-F3 (UML) e F7 (relatório). O código e os testes já estão adiantados; o risco agora
-está concentrado na documentação e na entrega.
+**Próxima fase:** **F2 — Levantamento e especificação de requisitos (M2)**, seguida
+de F3 (UML), F4 (arquitectura) e F7 (relatório). O código e os testes já estão
+adiantados; o risco agora está concentrado na documentação e na rastreabilidade.
 
 ---
 
@@ -83,13 +83,14 @@ está concentrado na documentação e na entrega.
 
 **Objectivo:** compreender o problema e delimitar o sistema.
 
-- [ ] Escrever o plano do projecto: âmbito, objectivos, pressupostos e restrições.
-- [ ] Identificar actores, stakeholders e necessidades de cada um.
-- [ ] Delimitar a fronteira do sistema (o que entra e o que fica fora).
-- [ ] Definir papéis no grupo e responsabilidades por artefacto.
-- [ ] Registar riscos (técnicos, de prazo, de dados) e mitigação.
-- [ ] Justificar a escolha PHP + MySQL face a Java/Oracle.
-- [ ] Definir o MVP: 4 fluxos essenciais (6.8).
+- [x] Escrever o plano do projecto: âmbito, objectivos, pressupostos e restrições.
+- [x] Identificar actores, stakeholders e necessidades de cada um.
+- [x] Delimitar a fronteira do sistema (o que entra e o que fica fora).
+- [x] Definir papéis no grupo e responsabilidades por artefacto.
+- [x] Registar riscos (técnicos, de prazo, de dados) e mitigação.
+- [x] Justificar a escolha PHP + MySQL face a Java/Oracle.
+- [x] Definir o MVP: 4 fluxos essenciais (6.8).
+- [x] Registar o plano em `docs/01-plano.md` (versão 1.0, 13/12/2026).
 
 **Check de fase:**
 > Existe um documento com âmbito, actores, fronteira, papéis, riscos e MVP; cada elemento do grupo consegue explicar o problema em 2 minutos.
@@ -338,7 +339,9 @@ docker compose exec app php -v
 | 13/12/2026 | F5 | MVP com leituras, substituição de contador, correcção auditada, períodos, tarifas, alertas, equipamentos, manutenções, produção e relatórios | `src/` |
 | 13/12/2026 | F6 | 10 testes executados, incluindo 2 negativos; cenário 6.7 = 250 kWh | `docs/05-testes.md` |
 | 13/12/2026 | F0/F5/F6 | Commit inicial do projecto | `e2bfcb5` |
+| 13/12/2026 | F1 | Plano do projecto com âmbito, actores, fronteira, papéis, riscos e MVP | `docs/01-plano.md` |
 
-**Próximo passo:** abrir F1 e produzir `docs/01-plano.md` com âmbito, actores,
-fronteira do sistema, papéis, riscos e definição do MVP. Sem esse documento,
-F1 e o marco M1 continuam abertos.
+**Próximo passo:** abrir F2 e produzir `docs/02-requisitos.md` com 8 a 12 RF
+priorizados, 5 RNF mensuráveis, histórias de utilizador, regras de negócio RN-01…RN-05
+e a matriz de rastreabilidade RF ↔ RN ↔ UC ↔ modelo ↔ teste. O marco M1 continua
+aberto até à demonstração em aula, apesar de o artefacto de F1 já estar no repositório.

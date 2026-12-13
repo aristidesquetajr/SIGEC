@@ -164,6 +164,7 @@ SIGEC/
 │   └── 02-seed.sql             # dados fictícios
 ├── docs/
 │   ├── enunciado-extraido.md   # texto integral do enunciado
+│   ├── 01-plano.md             # âmbito, actores, riscos e MVP
 │   ├── cronograma.md           # plano por fases com checkpoints
 │   └── 05-testes.md            # testes executados e evidências
 └── src/
