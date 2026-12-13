@@ -3,7 +3,7 @@
 **Projecto:** 07 — Sistema de Gestão de Energia Comunitária e Consumo Inteligente
 **Disciplina:** Engenharia e Análise de Software II
 **Stack:** PHP 8.3 (servidor) · HTML5 · CSS3 · JavaScript · MySQL 8.0
-**Data de referência:** 12 de Dezembro de 2026
+**Data de referência:** 13 de Dezembro de 2026
 **Prazo do relatório:** 18 de Dezembro de 2026, 23h59
 **Defesa:** semana final (entrega da pen drive no dia da defesa)
 
@@ -25,17 +25,21 @@
 
 | Fase | Marco | Estado | Check de saída | Evidência |
 | --- | --- | --- | --- | --- |
-| F0 — Fundação técnica | — | `[x]` | Docker + BD + login a funcionar | `README.md`, `docker-compose.yml`, `database/*.sql` |
+| F0 — Fundação técnica | — | `[x]` | Docker + BD + login a funcionar | `README.md`, `docker-compose.yml`, `database/*.sql`, commit `e2bfcb5` |
 | F1 — Planeamento e análise | M1 | `[ ]` | Âmbito, actores, riscos e papéis definidos | `docs/01-plano.md` |
 | F2 — Requisitos | M2 | `[ ]` | 8–12 RF, 5+ RNF, RN, US e rastreabilidade | `docs/02-requisitos.md` |
 | F3 — Modelação UML e dados | M3 | `[ ]` | 5 diagramas UML + modelo lógico/físico | `docs/03-modelacao.md` |
 | F4 — Arquitectura e UX | M3 | `[ ]` | Arquitectura em camadas + protótipos | `docs/04-arquitectura.md` |
-| F5 — Implementação do MVP | M4 | `[x]` | 4 fluxos essenciais a funcionar | `src/` + demonstração |
+| F5 — Implementação do MVP | M4 | `[x]` | 4 fluxos essenciais a funcionar | `src/` + `docs/05-testes.md` |
 | F6 — Testes | M4 | `[x]` | 6+ testes, 2 negativos, cenário 6.7 | `docs/05-testes.md` |
 | F7 — Relatório e entrega | — | `[ ]` | PDF + código + matriz + declaração IA | PDF submetido |
 | F8 — Defesa | M5 | `[ ]` | Demonstração + alteração supervisionada | grelha da defesa |
 
 **Progresso actual:** 3 de 9 fases concluídas (33%) — F0, F5 e F6.
+
+**Próxima fase:** **F1 — Planeamento e análise (M1)**, seguida de F2 (requisitos),
+F3 (UML) e F7 (relatório). O código e os testes já estão adiantados; o risco agora
+está concentrado na documentação e na entrega.
 
 ---
 
@@ -65,9 +69,10 @@
 - [x] Montar `./src` no contentor `app` para reflexão imediata das alterações.
 - [x] Criar `database/01-schema.sql` e `database/02-seed.sql`.
 - [x] Implementar autenticação, sessão e controlo de acesso por perfil.
-- [x] Implementar cálculo de consumo com troca de contador e correcção auditada.
 - [x] Validar `docker compose up --build` e login com os 4 perfis.
 - [x] Registar no README os comandos de arranque, reset e credenciais demo.
+- [x] Confirmar recarregamento imediato do código sem rebuild (`docs/05-testes.md` §4).
+- [x] Versionar o projecto no Git com commit inicial (`e2bfcb5`).
 
 **Check de fase:**
 > `docker compose ps` mostra `app` e `db` saudáveis; `http://localhost:8080` abre o login; editar um ficheiro em `src/` e recarregar o browser mostra a alteração sem rebuild.
@@ -321,3 +326,19 @@ docker compose exec db mysql -u sigec -psigec sigec
 # Verificar o PHP
 docker compose exec app php -v
 ```
+
+---
+
+## 9. Registo de execução
+
+| Data | Fase | Acção | Evidência |
+| --- | --- | --- | --- |
+| 12/12/2026 | F0 | Extração do enunciado, stack e ambiente Docker definidos | `docs/enunciado-extraido.md` |
+| 13/12/2026 | F0 | `app` e `db` saudáveis; login nos 4 perfis; live reload validado | `docker compose ps`, `docs/05-testes.md` |
+| 13/12/2026 | F5 | MVP com leituras, substituição de contador, correcção auditada, períodos, tarifas, alertas, equipamentos, manutenções, produção e relatórios | `src/` |
+| 13/12/2026 | F6 | 10 testes executados, incluindo 2 negativos; cenário 6.7 = 250 kWh | `docs/05-testes.md` |
+| 13/12/2026 | F0/F5/F6 | Commit inicial do projecto | `e2bfcb5` |
+
+**Próximo passo:** abrir F1 e produzir `docs/01-plano.md` com âmbito, actores,
+fronteira do sistema, papéis, riscos e definição do MVP. Sem esse documento,
+F1 e o marco M1 continuam abertos.
