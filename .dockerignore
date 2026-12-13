@@ -1,0 +1,9 @@
+.git
+.gitignore
+.DS_Store
+tmp
+docs
+README.md
+database
+docker-compose.yml
+.env

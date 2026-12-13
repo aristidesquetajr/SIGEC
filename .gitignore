@@ -1,0 +1,75 @@
+# ============================================================
+# Biblioteca Universitária — .gitignore
+# Regra: versionar código, esquema SQL, documentação e imagens
+# do site. Nunca versionar credenciais, uploads de utilizadores,
+# logs nem ficheiros gerados pela máquina.
+# ============================================================
+
+# ---------- Sistema operativo ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+desktop.ini
+
+# ---------- Editores e IDE ----------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+*.bak
+
+# ---------- Credenciais e configuração local ----------
+# O ficheiro real de configuração tem a password da BD e não pode ir para o Git.
+# Versiona-se apenas o exemplo: config/config.example.php
+config/config.php
+config/config.local.php
+includes/config.php
+includes/config.local.php
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ---------- PHP / Composer ----------
+/vendor/
+composer.phar
+.php-cs-fixer.cache
+.phpunit.result.cache
+
+# ---------- Dependências de frontend ----------
+/node_modules/
+/dist/
+/entrega/
+
+# ---------- Ficheiros gerados em execução ----------
+/logs/
+*.log
+/cache/
+/storage/
+/backups/
+/dumps/
+*.sql.gz
+*.sql.bak
+
+# Uploads de utilizadores: a pasta existe, o conteúdo não é versionado.
+/uploads/*
+!/uploads/.gitkeep
+
+# ---------- Área de trabalho temporária ----------
+# O enunciado oficial vive em docs/enunciado/; tmp/ é rascunho local.
+/tmp/
+/output/
+
+# ---------- macOS / MAMP ----------
+*.local

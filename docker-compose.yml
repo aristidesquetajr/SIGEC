@@ -1,0 +1,69 @@
+name: sigec
+
+# ============================================================
+# SIGEC — dois services:
+#   app -> PHP 8.3 + Apache (código montado de ./src)
+#   db  -> MySQL 8.0 (scripts de ./database na primeira criação)
+#
+# Alterações em ./src são reflectidas de imediato no browser.
+# ============================================================
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: sigec-app:latest
+    container_name: sigec_app
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
+    volumes:
+      # Live reload: o contentor lê directamente os ficheiros do host.
+      - ./src:/var/www/html
+    environment:
+      APP_DEBUG: ${APP_DEBUG:-1}
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_DATABASE: ${MYSQL_DATABASE:-sigec}
+      DB_USERNAME: ${MYSQL_USER:-sigec}
+      DB_PASSWORD: ${MYSQL_PASSWORD:-sigec}
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - sigec_net
+
+  db:
+    image: mysql:8.0
+    container_name: sigec_db
+    restart: unless-stopped
+    ports:
+      # 3307 no host para não colidir com um MySQL local.
+      - "${DB_PORT_HOST:-3307}:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root}
+      MYSQL_DATABASE: ${MYSQL_DATABASE:-sigec}
+      MYSQL_USER: ${MYSQL_USER:-sigec}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:-sigec}
+      TZ: Africa/Luanda
+    volumes:
+      - db_data:/var/lib/mysql
+      # Executados apenas quando o volume da BD é criado pela primeira vez.
+      - ./database:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+    networks:
+      - sigec_net
+
+volumes:
+  db_data:
+    name: sigec_db_data
+
+networks:
+  sigec_net:
+    name: sigec_net
