@@ -166,6 +166,8 @@ SIGEC/
 │   ├── enunciado-extraido.md   # texto integral do enunciado
 │   ├── 01-plano.md             # âmbito, actores, riscos e MVP
 │   ├── 02-requisitos.md        # RF, RNF, RN, UC, US e rastreabilidade
+│   ├── 03-modelacao.md         # UML, modelo lógico/físico e rastreabilidade
+│   ├── diagramas/              # fontes .drawio + PNG exportados
 │   ├── cronograma.md           # plano por fases com checkpoints
 │   └── 05-testes.md            # testes executados e evidências
 └── src/

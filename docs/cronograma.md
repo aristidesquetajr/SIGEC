@@ -28,18 +28,18 @@
 | F0 — Fundação técnica | — | `[x]` | Docker + BD + login a funcionar | `README.md`, `docker-compose.yml`, `database/*.sql`, commit `e2bfcb5` |
 | F1 — Planeamento e análise | M1 | `[x]` | Âmbito, actores, riscos e papéis definidos | `docs/01-plano.md` (demonstração em aula pendente) |
 | F2 — Requisitos | M2 | `[x]` | 8–12 RF, 5+ RNF, RN, US e rastreabilidade | `docs/02-requisitos.md` (demonstração em aula pendente) |
-| F3 — Modelação UML e dados | M3 | `[ ]` | 5 diagramas UML + modelo lógico/físico | `docs/03-modelacao.md` |
+| F3 — Modelação UML e dados | M3 | `[x]` | Diagramas UML + modelo lógico/físico | `docs/03-modelacao.md` + `docs/diagramas/` (demonstração em aula pendente) |
 | F4 — Arquitectura e UX | M3 | `[ ]` | Arquitectura em camadas + protótipos | `docs/04-arquitectura.md` |
 | F5 — Implementação do MVP | M4 | `[x]` | 4 fluxos essenciais a funcionar | `src/` + `docs/05-testes.md` |
 | F6 — Testes | M4 | `[x]` | 6+ testes, 2 negativos, cenário 6.7 | `docs/05-testes.md` |
 | F7 — Relatório e entrega | — | `[ ]` | PDF + código + matriz + declaração IA | PDF submetido |
 | F8 — Defesa | M5 | `[ ]` | Demonstração + alteração supervisionada | grelha da defesa |
 
-**Progresso actual:** 5 de 9 fases concluídas (56%) — F0, F1, F2, F5 e F6.
+**Progresso actual:** 6 de 9 fases concluídas (67%) — F0, F1, F2, F3, F5 e F6.
 
-**Próxima fase:** **F3 — Modelação UML e base de dados (M3)**, seguida de F4
-(arquitectura), F7 (relatório) e F8 (defesa). O código e os testes já estão
-adiantados; o caminho crítico é agora a modelação e o relatório.
+**Próxima fase:** **F4 — Arquitectura e experiência de utilização (M3)**, seguida
+de F7 (relatório) e F8 (defesa). O código e os testes já estão adiantados; o
+caminho crítico é agora a arquitectura e o relatório.
 
 ---
 
@@ -118,16 +118,16 @@ adiantados; o caminho crítico é agora a modelação e o relatório.
 
 **Objectivo:** desenhar antes de codificar e provar que o modelo suporta as regras.
 
-- [ ] Diagrama de casos de uso (actores e UC-01…UC-n).
-- [ ] Diagrama de classes (Unidade, Contador, Leitura, Período, Tarifa, Alerta, Equipamento, Manutenção, Produção).
-- [ ] Diagramas de sequência: registar leitura, substituir contador, corrigir anomalia, fechar período.
-- [ ] Diagrama de actividades do fluxo de leitura/anomalia.
-- [ ] Diagrama de estados da Leitura e do Período.
-- [ ] Modelo lógico e físico da BD (já implementado em `database/01-schema.sql`; falta o diagrama).
-- [ ] Validar chaves, restrições e integridade referencial no modelo.
+- [x] Diagrama de casos de uso (6 actores, utilizador abstracto e UC-01…UC-14).
+- [x] Diagrama de classes (13 entidades, incluindo Alerta, Limite e Auditoria).
+- [x] Diagramas de sequência: registar leitura, substituir contador, corrigir anomalia, fechar período.
+- [x] Diagrama de actividades do fluxo de leitura/anomalia.
+- [x] Diagrama de estados da Leitura e do Período.
+- [x] Modelo lógico e físico da BD, alinhado com `database/01-schema.sql`.
+- [x] Validar chaves, restrições e integridade referencial no modelo.
 
 **Check de fase:**
-> Os 5 tipos de diagramas existem; o modelo físico corresponde ao SQL; o cenário 6.7 é representável apenas com as entidades desenhadas.
+> Os tipos de diagramas exigidos existem; o modelo físico corresponde ao SQL; o cenário 6.7 é representável apenas com as entidades desenhadas.
 
 ---
 
@@ -342,8 +342,9 @@ docker compose exec app php -v
 | 13/12/2026 | F0/F5/F6 | Commit inicial do projecto | `e2bfcb5` |
 | 13/12/2026 | F1 | Plano do projecto com âmbito, actores, fronteira, papéis, riscos e MVP | `docs/01-plano.md` |
 | 13/12/2026 | F2 | 12 RF, 8 RNF, RN-01…RN-11, 14 UC, 12 US e matriz de rastreabilidade | `docs/02-requisitos.md` |
+| 13/12/2026 | F3 | 10 diagramas draw.io (casos de uso, classes, 4 sequências, actividades, 2 estados, dados) e modelo lógico/físico validado | `docs/03-modelacao.md`, `docs/diagramas/` |
 
-**Próximo passo:** abrir F3 e produzir `docs/03-modelacao.md` com casos de uso,
-classes, sequência, actividades, estados e o modelo lógico/físico da base de dados.
-A especificação de F2 é a entrada directa dessa fase. Os marcos M1 e M2 continuam
-abertos até à demonstração em aula, apesar de os artefactos já estarem no repositório.
+**Próximo passo:** abrir F4 e produzir `docs/04-arquitectura.md` com a arquitectura
+em camadas, o fluxo de um pedido, os contentores Docker, as decisões de segurança e
+o mapa de navegação. Os marcos M1, M2 e M3 continuam abertos até à demonstração em
+aula, apesar de os artefactos já estarem no repositório.
