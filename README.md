@@ -165,6 +165,7 @@ SIGEC/
 ├── docs/
 │   ├── enunciado-extraido.md   # texto integral do enunciado
 │   ├── 01-plano.md             # âmbito, actores, riscos e MVP
+│   ├── 02-requisitos.md        # RF, RNF, RN, UC, US e rastreabilidade
 │   ├── cronograma.md           # plano por fases com checkpoints
 │   └── 05-testes.md            # testes executados e evidências
 └── src/

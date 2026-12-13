@@ -27,7 +27,7 @@
 | --- | --- | --- | --- | --- |
 | F0 — Fundação técnica | — | `[x]` | Docker + BD + login a funcionar | `README.md`, `docker-compose.yml`, `database/*.sql`, commit `e2bfcb5` |
 | F1 — Planeamento e análise | M1 | `[x]` | Âmbito, actores, riscos e papéis definidos | `docs/01-plano.md` (demonstração em aula pendente) |
-| F2 — Requisitos | M2 | `[ ]` | 8–12 RF, 5+ RNF, RN, US e rastreabilidade | `docs/02-requisitos.md` |
+| F2 — Requisitos | M2 | `[x]` | 8–12 RF, 5+ RNF, RN, US e rastreabilidade | `docs/02-requisitos.md` (demonstração em aula pendente) |
 | F3 — Modelação UML e dados | M3 | `[ ]` | 5 diagramas UML + modelo lógico/físico | `docs/03-modelacao.md` |
 | F4 — Arquitectura e UX | M3 | `[ ]` | Arquitectura em camadas + protótipos | `docs/04-arquitectura.md` |
 | F5 — Implementação do MVP | M4 | `[x]` | 4 fluxos essenciais a funcionar | `src/` + `docs/05-testes.md` |
@@ -35,11 +35,11 @@
 | F7 — Relatório e entrega | — | `[ ]` | PDF + código + matriz + declaração IA | PDF submetido |
 | F8 — Defesa | M5 | `[ ]` | Demonstração + alteração supervisionada | grelha da defesa |
 
-**Progresso actual:** 4 de 9 fases concluídas (44%) — F0, F1, F5 e F6.
+**Progresso actual:** 5 de 9 fases concluídas (56%) — F0, F1, F2, F5 e F6.
 
-**Próxima fase:** **F2 — Levantamento e especificação de requisitos (M2)**, seguida
-de F3 (UML), F4 (arquitectura) e F7 (relatório). O código e os testes já estão
-adiantados; o risco agora está concentrado na documentação e na rastreabilidade.
+**Próxima fase:** **F3 — Modelação UML e base de dados (M3)**, seguida de F4
+(arquitectura), F7 (relatório) e F8 (defesa). O código e os testes já estão
+adiantados; o caminho crítico é agora a modelação e o relatório.
 
 ---
 
@@ -101,12 +101,13 @@ adiantados; o risco agora está concentrado na documentação e na rastreabilida
 
 **Objectivo:** transformar o enunciado em requisitos verificáveis.
 
-- [ ] Especificar 8–12 requisitos funcionais priorizados (RF-01…RF-12) com critérios de aceitação.
-- [ ] Especificar pelo menos 5 requisitos não funcionais mensuráveis (RNF-01…RNF-05): desempenho, segurança, usabilidade, disponibilidade, restrições.
-- [ ] Formalizar as regras de negócio RN-01…RN-05 e acrescentar as necessárias.
-- [ ] Escrever histórias de utilizador no formato «Como… quero… para…».
-- [ ] Criar a matriz de rastreabilidade RF ↔ RN ↔ UC ↔ modelo ↔ teste.
-- [ ] Definir o dicionário de dados e os ciclos de vida (período e leitura).
+- [x] Especificar 8–12 requisitos funcionais priorizados (RF-01…RF-12) com critérios de aceitação.
+- [x] Especificar pelo menos 5 requisitos não funcionais mensuráveis (RNF-01…RNF-08): desempenho, segurança, usabilidade, disponibilidade, restrições.
+- [x] Formalizar as regras de negócio RN-01…RN-05 e acrescentar as necessárias (RN-06…RN-11).
+- [x] Escrever histórias de utilizador no formato «Como… quero… para…».
+- [x] Criar a matriz de rastreabilidade RF ↔ RN ↔ UC ↔ modelo ↔ teste.
+- [x] Definir o dicionário de dados e os ciclos de vida (período e leitura).
+- [x] Registar a especificação em `docs/02-requisitos.md` (versão 1.0, 13/12/2026).
 
 **Check de fase:**
 > Qualquer regra de negócio do enunciado tem requisito, caso de uso, modelo e teste associados na matriz; não há RF sem critério de aceitação.
@@ -340,8 +341,9 @@ docker compose exec app php -v
 | 13/12/2026 | F6 | 10 testes executados, incluindo 2 negativos; cenário 6.7 = 250 kWh | `docs/05-testes.md` |
 | 13/12/2026 | F0/F5/F6 | Commit inicial do projecto | `e2bfcb5` |
 | 13/12/2026 | F1 | Plano do projecto com âmbito, actores, fronteira, papéis, riscos e MVP | `docs/01-plano.md` |
+| 13/12/2026 | F2 | 12 RF, 8 RNF, RN-01…RN-11, 14 UC, 12 US e matriz de rastreabilidade | `docs/02-requisitos.md` |
 
-**Próximo passo:** abrir F2 e produzir `docs/02-requisitos.md` com 8 a 12 RF
-priorizados, 5 RNF mensuráveis, histórias de utilizador, regras de negócio RN-01…RN-05
-e a matriz de rastreabilidade RF ↔ RN ↔ UC ↔ modelo ↔ teste. O marco M1 continua
-aberto até à demonstração em aula, apesar de o artefacto de F1 já estar no repositório.
+**Próximo passo:** abrir F3 e produzir `docs/03-modelacao.md` com casos de uso,
+classes, sequência, actividades, estados e o modelo lógico/físico da base de dados.
+A especificação de F2 é a entrada directa dessa fase. Os marcos M1 e M2 continuam
+abertos até à demonstração em aula, apesar de os artefactos já estarem no repositório.
